@@ -38,7 +38,7 @@ export default function Hero({ setActiveItem }: { setActiveItem: (item: string) 
                 <span className="material-symbols-outlined">data_object</span>
               </div>
               <div>
-                <div className="text-xl font-bold font-headline text-on-surface">1.8K+</div>
+                <div className="text-xl font-bold font-headline text-on-surface">1.9K+</div>
                 <div className="text-xs text-on-surface-variant uppercase tracking-wider">
                   Instalaciones de NuGet
                 </div>
@@ -49,7 +49,7 @@ export default function Hero({ setActiveItem }: { setActiveItem: (item: string) 
                 <span className="material-symbols-outlined">javascript</span>
               </div>
               <div>
-                <div className="text-xl font-bold font-headline text-on-surface">500+</div>
+                <div className="text-xl font-bold font-headline text-on-surface">700+</div>
                 <div className="text-xs text-on-surface-variant uppercase tracking-wider">
                   Descargas de NPM
                 </div>
